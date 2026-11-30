@@ -1,0 +1,17 @@
+# Optional database configuration for ChatServerProject.
+# Copy this file to "db.properties" (in the project root, next to the
+# run-server script) and edit it. Without this file the server uses the
+# embedded SQLite database chat.db, which needs no setup at all.
+#
+# Environment variables CHAT_DB_URL / CHAT_DB_USER / CHAT_DB_PASS
+# override these values (Lecture 06: never hard-code credentials).
+
+# --- SQLite (default, nothing to configure) ---
+db.url=jdbc:sqlite:chat.db
+db.user=
+db.password=
+
+# --- MySQL (Lecture 06 profile; also add mysql-connector-j to the classpath) ---
+# db.url=jdbc:mysql://localhost:3306/chatdb
+# db.user=root
+# db.password=password

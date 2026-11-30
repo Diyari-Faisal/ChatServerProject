@@ -1,0 +1,15 @@
+# Runtime database data (created automatically by the server)
+*.db
+*.db-journal
+
+# Local database configuration (may contain credentials)
+db.properties
+
+# Test and build artifacts
+test_server.log
+sources.txt
+*.class.unused
+
+# OS files
+.DS_Store
+Thumbs.db
